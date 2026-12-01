@@ -56,8 +56,9 @@ jobs:
               if not match or str(run.get('id'))!=match.group(1):continue
               grouped[int(run['id'])].append(a)
           # Run completion is checked through GitHub, never merely inferred from age.
-          # Keep two latest successful bundles for comparison and two recent
-          # failed/cancelled bundles for diagnostics. Anything still running is safe.
+          # Published successful runs no longer require intermediate artifacts.
+          # Failed/cancelled runs retain diagnostics for at most two hours.
+          # Unfinished runs and unrelated artifacts are never touched.
           successful=[]
           failed=[]
           for run_id in grouped:
@@ -71,8 +72,8 @@ jobs:
                   failed.append(run_id)
           successful.sort(reverse=True)
           failed.sort(reverse=True)
-          retained_success=set(successful[:2])
-          retained_failed=set(failed[:2])
+          retained_success=set()
+          retained_failed=set()
           now=datetime.datetime.now(timezone.utc)
           def age_hours(a):
               created=datetime.datetime.fromisoformat(a['created_at'].replace('Z','+00:00'))
@@ -82,7 +83,7 @@ jobs:
                for a in grouped[run_id]]
               +
               # Do not accumulate diagnostic artifacts from persistent failures.
-              # Protect newest two failed runs and at least two hours of their data.
+              # Protect only the first two hours of failed-run diagnostics.
               [a for run_id in failed if run_id not in retained_failed
                for a in grouped[run_id] if age_hours(a)>=2]
           )
