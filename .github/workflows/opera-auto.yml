@@ -23,7 +23,7 @@ jobs:
       - name: Checkout private backend
         uses: actions/checkout@v4
         with:
-          repository: robspugliese-design/critici-opera-backend
+          repository: criticiostinatiritmici-dotcom/critici-opera-backend
           ref: main
           path: backend
           ssh-key: ${{ secrets.BACKEND_READ_KEY }}
@@ -76,7 +76,7 @@ jobs:
       - name: Checkout private backend
         uses: actions/checkout@v4
         with:
-          repository: robspugliese-design/critici-opera-backend
+          repository: criticiostinatiritmici-dotcom/critici-opera-backend
           ref: main
           path: backend
           ssh-key: ${{ secrets.BACKEND_READ_KEY }}
@@ -203,7 +203,7 @@ jobs:
         if: steps.existing.outcome == 'failure'
         uses: actions/checkout@v4
         with:
-          repository: robspugliese-design/critici-opera-backend
+          repository: criticiostinatiritmici-dotcom/critici-opera-backend
           ref: main
           path: backend
           ssh-key: ${{ secrets.BACKEND_READ_KEY }}
@@ -305,7 +305,7 @@ jobs:
       - name: Checkout private backend
         uses: actions/checkout@v4
         with:
-          repository: robspugliese-design/critici-opera-backend
+          repository: criticiostinatiritmici-dotcom/critici-opera-backend
           ref: main
           path: backend
           ssh-key: ${{ secrets.BACKEND_READ_KEY }}
