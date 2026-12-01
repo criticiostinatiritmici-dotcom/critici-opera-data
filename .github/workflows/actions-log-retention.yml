@@ -1,8 +1,9 @@
 name: Actions log retention safeguard
-# Temporarily paused at owner's request on 2026-10-24.
-# Manual execution remains available; automatic triggers are suspended.
+# Daily retention safeguard on the dedicated artwork account.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '47 3 * * *'
 permissions:
   contents: read
   actions: write
