@@ -1,12 +1,12 @@
 {
   "schema": "critici-opera-github-update-v1",
   "scientific_schema_version": 2,
-  "generation_id": "47021790043",
-  "source_commit": "f05d7c93d19d658f6164a91d278efad4a2d4db47",
-  "generated_at": "2026-12-03T02:43:01.792797+00:00",
+  "generation_id": "47042923369",
+  "source_commit": "a94e3d0d36518beca58687a258e2391575ceba90",
+  "generated_at": "2026-12-03T05:30:05.773341+00:00",
   "window_start": "2026-11-27",
   "window_end": "2026-12-03",
-  "discovery_generated_at": "2026-12-03T02:42:15.241155+00:00",
+  "discovery_generated_at": "2026-12-03T05:29:26.897251+00:00",
   "pending_total_at_discovery": 0,
   "targets_selected": 0,
   "tiles_successful": 0,
@@ -19,7 +19,7 @@
   },
   "payload": {
     "name": "update.ndjson.gz",
-    "sha256": "4474e0e8bb13160e6143570336a613e328bdf93592cde1f92accbc231e115082",
+    "sha256": "0d7abf4a2e3228a76cbda53133909f4c96732329f95cb0d6eb983160091aff43",
     "bytes": 39,
     "encoding": "gzip+ndjson"
   }
