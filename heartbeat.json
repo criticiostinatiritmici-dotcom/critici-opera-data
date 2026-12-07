@@ -1,9 +1,9 @@
 {
   "schema": "critici-opera-heartbeat-1",
-  "generated_at": "2026-12-07T14:39:45.562821+00:00",
-  "run_id": "47843597225",
-  "targets_selected": 48,
-  "tiles_successful": 48,
+  "generated_at": "2026-12-07T16:24:29.428847+00:00",
+  "run_id": "47865860368",
+  "targets_selected": 0,
+  "tiles_successful": 0,
   "tiles_failed": 0,
   "status": "ok"
 }
