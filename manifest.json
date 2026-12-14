@@ -1,26 +1,26 @@
 {
   "schema": "critici-opera-github-update-v1",
   "scientific_schema_version": 2,
-  "generation_id": "49340704094",
-  "source_commit": "2eacb12677002cc0136544a241c5f0c2efd6cdc4",
-  "generated_at": "2026-12-14T16:55:28.302089+00:00",
+  "generation_id": "49362335497",
+  "source_commit": "c88a008bb252e7893921598457bd4fffde2d9237",
+  "generated_at": "2026-12-14T18:39:02.821438+00:00",
   "window_start": "2026-12-08",
   "window_end": "2026-12-14",
-  "discovery_generated_at": "2026-12-14T16:54:02.285533+00:00",
-  "pending_total_at_discovery": 2,
-  "targets_selected": 2,
-  "tiles_successful": 2,
+  "discovery_generated_at": "2026-12-14T18:37:07.712121+00:00",
+  "pending_total_at_discovery": 161,
+  "targets_selected": 161,
+  "tiles_successful": 161,
   "tiles_failed": 0,
   "failures": [],
   "catalog_delta": {
-    "rows": 0,
-    "sha256": "1b2950f1368912ef0e891a662110563a4cdbd45f2e853742dfa7f83bc19875eb",
-    "bytes": 78
+    "rows": 1,
+    "sha256": "22d8bbce1f48383d24c37b1a857f095b30bc035ab9b12deed8abba3b7f6b5cc5",
+    "bytes": 419
   },
   "payload": {
     "name": "update.ndjson.gz",
-    "sha256": "bfc212da978a9bc897307a9c9ae1356436c32154c4048e8012a1218ea03cd014",
-    "bytes": 566,
+    "sha256": "2e9511d9370e456331589b4fd764e971bf442be02cf924c111469b542ba550eb",
+    "bytes": 99820,
     "encoding": "gzip+ndjson"
   }
 }
