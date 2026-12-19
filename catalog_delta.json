@@ -1,1 +1,1 @@
-{"schema":"critici-opera-catalog-delta-1","tiles":427,"events_seen":2755,"rows":[]}
+{"schema":"critici-opera-catalog-delta-1","tiles":164,"events_seen":7044,"rows":[{"event_key":"T50HMK:2:2026-12-13","source_tile":"T50HMK","rank":2,"confirmed_first_detection":"2026-12-13","confirmed_last_detection":"2026-12-13","confirmed_duration_days":1,"latitude":-32.199551,"longitude":116.620578,"confirmed_trees_statistically_present_covered_area":12991,"strikes_per_second":0.150358796,"catalog_source":"github"}]}
